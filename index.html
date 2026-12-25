@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohd Abdul Gaffar | DevOps Engineer</title>
+  <meta name="description" content="Resume of Mohd Abdul Gaffar: CI/CD, Docker, Linux, security scanning and monitoring.">
+  <style>
+    :root{color-scheme:light dark;--bg:#f5f7fa;--ink:#14233b;--soft:#52617a;--line:#cfd7e3;--ok:#146c43;--link:#1d4fd7}
+    @media (prefers-color-scheme:dark){:root{--bg:#0f1a2b;--ink:#e8eef7;--soft:#a7b4c9;--line:#2b3c57;--ok:#5fd39a;--link:#8fb0ff}}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Segoe UI",system-ui,sans-serif}
+    main{max-width:760px;margin:auto;padding:48px 20px}
+    h1{font-size:clamp(2rem,7vw,3.2rem);line-height:1.1;margin:0}
+    h2{font-size:1.25rem;margin:36px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--ink)}
+    h3{margin:0;font-size:1.05rem}
+    p{margin:8px 0}
+    a{color:var(--link)}
+    .soft{color:var(--soft)}
+    ul{padding-left:20px;margin:8px 0}
+    .pipe{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:14px 0}
+    .pipe li{border:1px solid var(--line);border-left:5px solid var(--ok);padding:4px 12px;border-radius:4px}
+    .btn{margin-top:12px;padding:8px 14px;border:1px solid var(--line);border-radius:6px;background:transparent;color:var(--ink);font:inherit;cursor:pointer}
+    .btn:hover{border-color:var(--link);color:var(--link)}
+    @media print{
+      :root{--bg:#fff;--ink:#000;--soft:#333;--link:#000;--line:#999;--ok:#146c43}
+      main{padding:0}
+      body{font-size:12px}
+      h2{margin-top:14px}
+      .no-print{display:none}
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Mohd Abdul Gaffar</h1>
+      <p><strong>DevOps Engineer</strong>, Hyderabad, India. Open to relocating to Australia.</p>
+      <p>
+        <a href="mailto:abdulgaffar.au@gmail.com">abdulgaffar.au@gmail.com</a><br>
+        <a href="https://github.com">https://github.com</a>
+      </p>
+      <p class="soft">Subclass 403 (MATES) visa. Can join within one week of an offer.</p>
+      <button class="btn no-print" type="button" onclick="window.print()">Save as PDF</button>
+    </header>
+
+    <h2>Summary</h2>
+    <p>Associate DevOps engineer with hands-on experience in Linux, Docker, GitHub Actions, and Python, plus a working CI/CD pipeline featuring automated tests, Trivy security scanning, and Prometheus/Grafana monitoring. Preparing for AWS Certified Solutions Architect – Associate.</p>
+
+    <h2>Project</h2>
+    <h3><a href="https://github.com">Cloud-native DevOps pipeline</a></h3>
+    <ul class="pipe" aria-label="Pipeline stages">
+      <li>Test</li><li>Build</li><li>Scan</li><li>Publish</li><li>Monitor</li>
+    </ul>
+    <ul>
+      <li>Built a GitHub Actions pipeline that runs pytest, builds a Docker image, scans it with Trivy, and pushes it to Docker Hub.</li>
+      <li>Wrote a multi-stage Dockerfile running the Flask app as a non-root user with a health check.</li>
+      <li>Remediated HIGH image vulnerabilities by stripping unnecessary build tools.</li>
+      <li>Configured local observability with Docker Compose, Prometheus, and Grafana.</li>
+    </ul>
+
+    <h2>Experience</h2>
+    <h3>Associate DevOps Engineer</h3>
+    <p class="soft">A.R. Design Services, Hyderabad. September 2024 to December 2026.</p>
+    <ul>
+      <li>Automated build and deployment workflows with GitHub Actions to cut manual release steps and drift.</li>
+      <li>Maintained Linux servers (permissions, SSH hardening, service checks, patching) and containerized services with Docker.</li>
+      <li>Wrote Python and Bash helper scripts for log cleanup, backups, and health verification.</li>
+    </ul>
+
+    <h2>Skills</h2>
+    <p>
+      <strong>CI/CD &amp; VCS:</strong> GitHub Actions, Git, GitHub<br>
+      <strong>Cloud &amp; OS:</strong> AWS (in prep), Linux, Bash<br>
+      <strong>Containers:</strong> Docker, Docker Compose, Docker Hub<br>
+      <strong>Security:</strong> Trivy, GitHub Secrets<br>
+      <strong>Monitoring:</strong> Prometheus, Grafana<br>
+      <strong>Language:</strong> Python
+    </p>
+
+    <h2>Certifications</h2>
+    <ul>
+      <li>PCAP: Programming Essentials in Python, Cisco Networking Academy</li>
+      <li>Python Programming Certification, Naresh i Technologies</li>
+      <li>AWS Certified Solutions Architect – Associate (in progress)</li>
+    </ul>
+
+    <h2>Education</h2>
+    <h3>B.Sc. Computer Science</h3>
+    <p class="soft">G. Pulla Reddy Degree &amp; P.G College (Osmania University), 2021 to 2024. CGPA 7.91/10.</p>
+  </main>
+</body>
+</html>
